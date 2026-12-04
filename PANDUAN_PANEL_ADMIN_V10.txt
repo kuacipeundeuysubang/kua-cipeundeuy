@@ -1,0 +1,18 @@
+PANEL ADMIN V10 - KUA CIPEUNDEUY
+
+Perubahan:
+- Arsip Nikah mendapat URL khusus: arsip-admin.html (menggunakan satu login dan data Supabase lama)
+- Panel admin.html tetap untuk Pengumuman Nikah, Pegawai, Kepala KUA, Pengaturan Website.
+- Data Catin/Bimwin dan Layanan Digital tetap di halaman khusus yang sudah ada.
+- Sidebar dan tata letak Arsip/Panel dibuat konsisten; pencarian arsip lintas tahun tetap didahulukan.
+- Tidak ada migrasi SQL, tidak menghapus/mengubah data.
+
+Cara pemasangan:
+1. Backup repository aktif.
+2. Unggah admin.html, admin.js, admin-v10.css, arsip-admin.html ke root repository (beserta file lain jika menggunakan paket lengkap).
+3. Pastikan halaman arsip-admin.html hanya dapat diakses oleh admin yang berwenang setelah login.
+4. Tes halaman admin.html, arsip-admin.html, catin-admin.html, dan layanan-digital-admin.html.
+5. Tes pencarian arsip tanpa tahun, dengan tahun, pagination, edit arsip, impor-ekspor Excel.
+6. Tes pengumuman dan pengaturan pada admin.html.
+
+Tidak disertakan perubahan terhadap struktur Supabase atau izin RLS. Kode JavaScript diperiksa sintaks, tetapi interaksi login/DB langsung memerlukan uji manual.
