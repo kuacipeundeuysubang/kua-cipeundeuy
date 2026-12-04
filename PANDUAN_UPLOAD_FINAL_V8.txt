@@ -1,0 +1,35 @@
+KUA CIPEUNDEUY — ADMIN CATIN & BIMWIN V8 — PAKET SIAP UPLOAD
+
+DASAR: ZIP website “KUA CIPEUNDEUY WEB 2026.zip” yang dikirim pengguna.
+Revisi V2–V7 digabung, diikuti audit V8 pada bagian khusus Catin & Bimwin.
+
+YANG BERUBAH dibanding ZIP website asli:
+1. catin-admin.html — navigasi/header pengelola lebih ringkas.
+2. catin-admin.js — filter, cetak, nomor urut tetap (membaca SQL), alur tombol,
+   konfirmasi publikasi, ringkasan data, status perubahan belum disimpan.
+3. catin-documents.js — daftar hadir digabung per tanggal, 2 kolom TTD,
+   lokasi baku, tanpa kelompok/jumlah peserta/keterangan lokasi per baris.
+4. catin.css — penataan tabel, tombol, filter, formulir, responsivitas.
+File website lainnya disalin dari ZIP asli TANPA perubahan.
+
+CARA UNGGAH (DIREKOMENDASIKAN):
+- Cadangkan repository GitHub terlebih dahulu (Download ZIP / commit sebelumnya).
+- Dalam repository GitHub, hanya GANTI empat file di atas, pada folder ROOT.
+- Jangan mengunggah folder pembungkus “kua-cipeundeuy-main” ke dalam root.
+- Commit perubahan, cek Actions/Pages sukses, lalu refresh Ctrl+Shift+R.
+- File SQL penomoran V2 tidak perlu dijalankan kembali: sebelumnya telah diterapkan di Supabase.
+
+UJI WAJIB SETELAH PASANG:
+1. Login admin dan buka Data Calon Pengantin & Bimwin.
+2. Cek Arsip Formulir vs Jadwal Bimwin, filter dan pagination, pencarian nama.
+3. Buka pemeriksaan pasangan; uji perubahan kecil lalu Simpan.
+4. Cetak daftar hadir tanggal Bimwin dan pastikan dua kolom TTD.
+5. Uji Ekspor Excel, Biodata, N8, Undangan; pratinjau dan konfirmasi publikasi.
+6. Periksa formulir publik, pengumuman nikah, login, dan statistik.
+
+UJI LOKAL: sintaks JS + file ZIP diperiksa. Uji interaksi memakai browser
+lokal dengan data contoh bila memungkinkan. Akses ke Supabase produksi belum
+terverifikasi dalam pemeriksaan ini. Jika akses produksi mengembalikan pesan
+kesalahan, jangan menebak; periksa Console/Network browser.
+
+SELALU SIMPAN DATA PRIBADI PESERTA SESUAI KEBIJAKAN AKSES KUA.
