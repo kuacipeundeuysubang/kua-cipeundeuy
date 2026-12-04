@@ -1,0 +1,25 @@
+KUA CIPEUNDEUY — ADMIN WORKSPACE V9
+
+PERUBAHAN
+- Sidebar panel admin: satu jenis komponen navigasi untuk semua menu, satu penanda menu aktif.
+- Pengelompokan Pelayanan Nikah dan Website & Informasi.
+- Penataan ulang header, area pencarian, tabel, tombol, serta responsivitas HP.
+- Sub-navigasi yang konsisten pada halaman Data Catin & Bimwin dan Kelola Layanan Digital.
+- Tidak ada perubahan pada data Supabase, skema SQL, akun, query, atau kode penyimpanan.
+
+PAKET PATCH (rekomendasi)
+Unggah file admin.js, admin.css, catin-admin.html, catin.css, layanan-digital-admin.html ke root repository GitHub.
+Pastikan repository sebelumnya dicadangkan. Commit, lalu lakukan refresh Ctrl+Shift+R.
+
+PAKET LENGKAP
+Unggah isi folder kua-cipeundeuy-main/ ke root repository, jangan mengunggah folder pembungkusnya.
+
+UJI SETELAH UPLOAD
+1. Login admin. Pada setiap menu hanya satu yang aktif.
+2. Buka Catin & Bimwin dan kembali ke panel admin.
+3. Buka Kelola Layanan Digital dan kembali.
+4. Cari, Edit, Simpan data uji, lalu uji tombol Batal.
+5. Buka Pengaturan Website dan cek penyimpanan.
+6. Uji tampilan HP dan desktop.
+
+Catatan: data yang ditampilkan tetap berasal dari Supabase yang telah terhubung; paket tidak berisi ekspor atau migrasi data pribadi.

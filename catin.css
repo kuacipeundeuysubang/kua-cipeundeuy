@@ -191,3 +191,11 @@
  .catin-page .catin-savebar{bottom:8px}
 }
 @media(prefers-reduced-motion:reduce){.catin-page *{scroll-behavior:auto!important}}
+
+/* Workspace V9: konsistensi modul admin. */
+.catin-page .catin-wrap{max-width:1240px;padding-top:25px}
+.catin-page .catin-admin-header{border-radius:15px;box-shadow:0 7px 30px #173e3211}
+.catin-page .catin-card{box-shadow:0 5px 24px rgba(17,62,52,.035)}
+.catin-page .catin-actions .button{border-radius:9px}
+.catin-page :is(input,select,textarea):focus-visible{outline:3px solid #d7b473;outline-offset:2px}
+@media(max-width:600px){.catin-page .catin-wrap{padding:15px 13px 55px}.catin-page .admin-subnav{margin:14px 0 20px}}
