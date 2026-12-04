@@ -1,0 +1,22 @@
+KUA CIPEUNDEUY – V11 BERANDA ADMIN
+
+Paket PATCH:
+Ganti HANYA dua file di root repository GitHub:
+- admin.js
+- admin-v10.css
+
+Paket lengkap:
+Ekstrak isi folder kua-cipeundeuy-main/ ke root repository jika benar-benar diperlukan.
+
+Fitur:
+- Beranda Admin menjadi layar default setelah login (admin.html tanpa hash).
+- Tautan cepat ke Catin/Bimwin, Arsip Nikah, Pengumuman Nikah, Layanan Digital, Pegawai, Kepala KUA, dan Pengaturan Website.
+- Penanda aktif Beranda Admin, serta navigasi balik dari modul lain.
+- Tidak mengubah skema atau data Supabase.
+- Tidak perlu menjalankan SQL ulang.
+
+PENGUJIAN:
+Kode JavaScript sudah lolos pemeriksaan sintaks.
+Uji login dan fungsi setiap modul pada website produksi masih diperlukan.
+
+PENTING: Cadangkan versi V10 yang sekarang berjalan terlebih dahulu.
