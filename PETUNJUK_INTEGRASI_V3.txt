@@ -1,0 +1,12 @@
+INTEGRASI V3 PRESISI — UJI DULU SEBELUM PRODUKSI
+
+1. Tampilan utama dan empat subhalaman menggunakan HTML serta CSS pratinjau V3 yang sudah disetujui.
+2. Modul data publik membaca Supabase lama menggunakan config.js: pengumuman nikah, statistik tahunan, statistik bulanan (jika RPC tersedia), dan pegawai.
+3. Halaman layanan memakai services.js dan service-details.js; arsip, admin, login, dan formulir Catin tetap dari paket asli.
+4. Portal tampilan lama disimpan sebagai portal-klasik.html: di sana terdapat login petugas dan fitur asli, tanpa perlu mengubah database.
+5. JANGAN mengubah domain aktif sebelum halaman ini diuji pada branch/repo staging GitHub Pages.
+6. Jika ada statistik bulanan belum tersedia, jangan isi angka simulasi. Tinjau dulu SQL agregasi bulanan dari paket V4 sebelumnya.
+7. Tidak perlu menjalankan SQL untuk melihat preview atau untuk fitur tahunan/pengumuman/pegawai.
+8. Uji navigasi, login melalui portal-klasik, pengumuman, detail, tautan WhatsApp, unduh PNG, dan seluruh tabel dengan data asli.
+
+Berkas yang baru/berubah: index.html, layanan.html, informasi.html, profil.html, pegawai.html, portal-klasik.html, public-v3-functional.js, public-v3-functional.css. Semua file lain diambil dari website KUA CIPEUNDEUY WEB 2026.zip tanpa perubahan.
