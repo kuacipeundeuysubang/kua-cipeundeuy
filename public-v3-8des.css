@@ -235,3 +235,12 @@ body{background:#f6f9f6}
 .v3-quick a:after,.v3-stats-layout>section:after,.v3-service-info:after{content:'';position:absolute;left:-28px;bottom:-44px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.42),rgba(255,255,255,0) 66%);opacity:.34;pointer-events:none}
 .v3-quick a>*,.v3-stats-layout>section>*,.v3-service-info>*{position:relative;z-index:1}
 @media(max-width:760px){.v3-announcement-list:before{inset:0;border-radius:0;border-top:1px solid rgba(255,255,255,.12)}.v3-announcement-intro:before{display:none}}
+
+
+/* Perbaikan: dekorasi tidak boleh menutupi teks sambutan.
+   Pseudo-element lama mewarisi background gradien emas dan posisinya. */
+.v3-public-home .v3-announcement-intro::before,
+.v3-public-home .v3-announcement-intro::after{content:none!important;display:none!important}
+.v3-public-home .v3-announcement-intro>h1,
+.v3-public-home .v3-announcement-intro>p,
+.v3-public-home .v3-announcement-intro>.v3-primary-link{position:relative;z-index:2}
