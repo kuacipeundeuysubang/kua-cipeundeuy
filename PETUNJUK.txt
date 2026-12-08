@@ -1,9 +1,16 @@
-PATCH BERANDA V3 — REVISI PENGUMUMAN & STATISTIK BULANAN
+KUA Cipeundeuy — V3 Final Touch (8 Desember 2026)
 
-1. Cadangkan tiga file aktif: index.html, app.js, public-v3-8des.css.
-2. Upload hanya tiga file tersebut ke GitHub yang sedang memakai patch V3 8 Desember.
-3. File SQL bukan untuk GitHub dan TIDAK berjalan otomatis. Audit fungsi dan izin di Supabase sebelum menjalankan SQL di produksi.
-4. Statistik bulanan tetap menampilkan pesan jika RPC belum ada; tahun bisa dipilih setelah fungsi tersedia.
-5. Sesudah deploy, uji pengumuman, grafik tahunan, bulanan, menu, login, dan panel admin.
+PATCH INI DIBUAT UNTUK WEBSITE YANG TELAH MEMASANG PATCH V3 REVISI PENGUMUMAN & STATISTIK BULANAN.
 
-Perubahan terfokus pada beranda. Tidak ada file admin yang diganti.
+Perubahan hanya:
+- app.js: bagian informasi pelayanan di bawah statistik pada beranda.
+- public-v3-8des.css: tampilan kartu layanan pastel, gradasi, shadow, garis halus, footer dan informasi pelayanan.
+
+Pemasangan:
+1. Backup dulu app.js dan public-v3-8des.css yang aktif.
+2. Upload hanya dua file ini ke root repository GitHub.
+3. Commit, lalu periksa deploy GitHub Pages.
+4. Refresh paksa (Ctrl+Shift+R). Periksa beranda, klik seluruh enam kartu, statistik, detail pengumuman serta navigasi mobile.
+5. Jika ada masalah, kembalikan dua file cadangan.
+
+Tidak ada SQL baru dan tidak ada perubahan pada login, Supabase, atau panel admin. Statistik tetap memakai fungsi API yang sudah berjalan.
