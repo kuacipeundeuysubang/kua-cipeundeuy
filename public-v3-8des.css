@@ -69,3 +69,40 @@ body{background:#f6f9f6}
 @media(max-width:1000px){.v3-hero-grid{grid-template-columns:1.15fr 1fr}.v3-quick{grid-template-columns:repeat(3,1fr)}.v3-stats-layout{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.v3-public-home{padding-top:16px}.v3-hero-grid,.v3-stats-layout{grid-template-columns:1fr}.v3-hero-card{min-height:280px;padding:27px 23px}.v3-hero-card h1{font-size:34px}.v3-announcement-spotlight{padding:20px}.v3-quick{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:13px 0 22px}.v3-quick a{min-height:96px;font-size:10px;padding:11px 4px}.v3-section-heading{align-items:flex-start}.v3-section-heading h2{font-size:21px}.v3-public-home .home-statistics{padding:19px}.v3-month-card{padding:21px}.v3-bottom-info{gap:11px}.v3-bottom-info>div{flex-basis:100%}}
 @media(max-width:380px){.v3-quick a span{width:35px;height:35px}.v3-quick a svg{width:20px;height:20px}.v3-quick a{font-size:9px}.v3-section-heading .v3-see-all{font-size:10px}}
+
+/* Beranda V3: pengumuman langsung, tanpa hero dekoratif yang berulang */
+.v3-announcement-board{display:grid;grid-template-columns:minmax(275px,.83fr) minmax(0,1.17fr);gap:0;background:#fff;border:1px solid #d9e8dc;border-radius:20px;box-shadow:0 15px 36px rgba(10,57,40,.08);overflow:hidden;min-height:230px}
+.v3-announcement-intro{padding:29px 33px;background:linear-gradient(135deg,#0a5946,#0c8063);color:white;display:flex;align-items:flex-start;flex-direction:column;justify-content:center;position:relative}
+.v3-announcement-intro:after{content:'';position:absolute;right:-45px;top:-65px;width:190px;height:190px;border:1px solid rgba(255,255,255,.14);border-radius:50%;pointer-events:none}
+.v3-announcement-intro .eyebrow{color:#ead58e;font-size:10px;letter-spacing:1.5px}
+.v3-announcement-intro h1{color:white;font-size:clamp(24px,2.8vw,35px);line-height:1.15;letter-spacing:-.7px;margin:12px 0}
+.v3-announcement-intro p{color:#dcf0e6;font-size:12px;line-height:1.65;margin-bottom:15px}
+.v3-announcement-intro .v3-primary-link{padding:10px 14px;position:relative;z-index:1}
+.v3-announcement-list{padding:23px 25px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.v3-announcement-list .v3-spotlight-head strong{font-size:17px;color:#174536}
+.v3-announcement-list .home-announcement-grid{display:grid;gap:8px;min-height:0}
+.v3-announcement-list .announcement-row{display:flex;align-items:center;gap:12px;padding:12px 13px;background:#f6faf7;border:1px solid #e0ece2;border-radius:12px;min-width:0}
+.v3-announcement-list .announcement-row>div:nth-child(2){min-width:0}
+.v3-announcement-list .announcement-row h3{font-family:inherit;font-weight:700;font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.v3-announcement-list .announcement-row p{font-size:11px}
+.v3-announcement-list .date-tile{min-width:52px;background:#e5f1e9;padding:7px 4px;border-radius:9px}
+.v3-announcement-list .date-tile strong{font-size:22px}
+.v3-announcement-list .announcement-row button{flex:0 0 auto}
+.v3-announcement-list .loading,.v3-announcement-list .empty{font-size:12px;background:#f5faf6;padding:15px;border-radius:10px;line-height:1.65}
+.v3-month-card{display:block}
+.v3-month-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:18px}
+.v3-month-header h3{margin-top:6px;font-size:18px;color:#194b38}
+.v3-year-label{display:grid;gap:5px;font-size:10px;color:#487360;font-weight:650;flex:0 0 83px}
+.v3-year-label select{width:100%;background:#fff;border:1px solid #cbded0;padding:7px;border-radius:7px;color:#214c38;font-size:12px}
+.v3-month-status,.v3-month-empty{font-size:12px;line-height:1.7;color:#506b5a;padding:12px 0}
+.v3-month-total{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;margin:0 0 13px}
+.v3-month-total strong{font-size:27px;color:#115b42;line-height:1}
+.v3-month-total span{font-size:11px;color:#667f6e}
+.v3-month-chart{height:162px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;border-bottom:1px solid #cddfd2;padding-bottom:2px}
+.v3-month-column{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0;height:100%;gap:4px}
+.v3-month-number{color:#4a7660;font-size:9px}
+.v3-month-track{height:116px;width:100%;max-width:19px;display:flex;align-items:end}
+.v3-month-bar{display:block;background:linear-gradient(#3d9a70,#0d6d50);width:100%;border-radius:4px 4px 0 0;min-height:0}
+.v3-month-name{font-size:9px;color:#567965}
+.v3-month-caption{font-size:10px!important;line-height:1.55!important;color:#678272;margin-top:14px}
+@media(max-width:760px){.v3-announcement-board{grid-template-columns:1fr}.v3-announcement-intro{padding:25px}.v3-announcement-list{padding:20px}.v3-announcement-intro h1{font-size:29px}}
