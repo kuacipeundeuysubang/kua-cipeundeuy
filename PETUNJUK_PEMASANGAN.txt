@@ -1,19 +1,20 @@
-KUA Cipeundeuy - Revisi admin calon pengantin & Bimwin V5 (gabungan V4 + perbaikan cetak)
+KUA CIPEUNDEUY — PAKET GABUNGAN ADMIN CATIN & BIMWIN V3 (BELUM DIUNGGAH)
 
-BELUM PERLU UPLOAD jika masih ingin mengumpulkan perbaikan.
+Mencakup semua revisi sebelumnya (v1 dan v2) beserta FILTER DUA KELOMPOK:
+1) Arsip Formulir: tahun dan bulan berdasarkan waktu formulir diterima di zona WIB.
+2) Jadwal Bimwin: tahun, bulan, dan tanggal berdasarkan tanggal kegiatan pada isian petugas.
+   Contoh: pengisian November 2026, jadwal Bimwin Desember 2026 tetap masuk pada tampilan Jadwal Bimwin Desember.
+3) Pencarian nama/nomor/kelompok dan status tersedia pada kedua mode.
+4) Pagination 25/50/100 baris (default 25). Cetak dan ekspor menggunakan seluruh hasil filter, bukan hanya halaman aktif.
+5) Penomoran permanen bulanan dan tahunan (SQL), dan daftar hadir dengan tanda tangan terpisah untuk suami/istri.
 
-Perubahan V5:
-- Cetak daftar hadir: hanya Tanggal dan Lokasi di informasi atas.
-- Lokasi cetak dibakukan: Balai KUA Kec. Cipeundeuy.
-- Tidak menampilkan kelompok, jumlah peserta, atau lokasi/kelompok di bawah nama calon suami.
-- Form pemeriksaan admin: lokasi Bimwin dipilih melalui dropdown satu pilihan baku.
-- Dua kolom tanda tangan calon suami/istri tetap ada.
-- Filter Arsip Formulir / Jadwal Bimwin, penomoran, dan logika cetak V4 tetap ada.
-- Lokasi tersimpan lama tidak otomatis diubah di database. Saat petugas menyimpan kembali formulir, nilai baru akan mengikuti pilihan baku.
+URUTAN PENERAPAN (NANTI SETELAH REVISI LAINNYA SELESAI):
+1. Cadangkan tabel Supabase public.kua_catin beserta ketiga file website lama.
+2. Periksa SQL 01_SQL_NOMOR_TETAP.sql dan jalankan SATU KALI melalui Supabase SQL Editor.
+3. Setelah SQL berhasil, unggah hanya catin-admin.js, catin-documents.js, catin.css ke ROOT repo GitHub.
+4. Commit, setelah Pages selesai deploy lakukan hard refresh browser.
+5. Uji satu data November dengan Bimwin Desember, cetak daftar hadir, dan nomor tetap.
+6. JANGAN unggah SQL atau TXT ke repository.
 
-FILE WEBSITE YANG BERUBAH: catin-admin.js, catin-documents.js.
-catin.css disertakan dari V4 agar paket tetap lengkap; tidak ada perubahan CSS V5.
-01_SQL_NOMOR_TETAP.sql hanya arsip referensi. Jangan jalankan ulang bila SQL sudah diterapkan dengan benar.
-
-Jika siap memasang: cadangkan file saat ini, unggah hanya catin-admin.js, catin-documents.js, catin.css ke folder yang sama di GitHub, lalu commit. Tidak perlu menimpa file lain.
-Verifikasi: sintaks JS dan konten paket diperiksa, tetapi pengujian di browser/produksi belum dilakukan.
+PERINGATAN: Ini patch kode yang sudah diperiksa sintaks, belum diuji di akun admin dan database produksi.
+Fitur Jadwal Bimwin tidak memasukkan formulir tanpa tanggal Bimwin; cari formulir demikian di Arsip Formulir.
