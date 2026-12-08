@@ -1,16 +1,10 @@
-KUA Cipeundeuy — V3 Final Touch (8 Desember 2026)
+Patch ini memperbarui area pengumuman pada beranda:
+- blok pengumuman dibuat satu nuansa warna hijau
+- judul sisi kanan menjadi "Pengumuman Kehendak Nikah · <bulan> <tahun>"
+- file yang diganti hanya app.js dan public-v3-8des.css
 
-PATCH INI DIBUAT UNTUK WEBSITE YANG TELAH MEMASANG PATCH V3 REVISI PENGUMUMAN & STATISTIK BULANAN.
-
-Perubahan hanya:
-- app.js: bagian informasi pelayanan di bawah statistik pada beranda.
-- public-v3-8des.css: tampilan kartu layanan pastel, gradasi, shadow, garis halus, footer dan informasi pelayanan.
-
-Pemasangan:
-1. Backup dulu app.js dan public-v3-8des.css yang aktif.
-2. Upload hanya dua file ini ke root repository GitHub.
-3. Commit, lalu periksa deploy GitHub Pages.
-4. Refresh paksa (Ctrl+Shift+R). Periksa beranda, klik seluruh enam kartu, statistik, detail pengumuman serta navigasi mobile.
-5. Jika ada masalah, kembalikan dua file cadangan.
-
-Tidak ada SQL baru dan tidak ada perubahan pada login, Supabase, atau panel admin. Statistik tetap memakai fungsi API yang sudah berjalan.
+Cara pasang:
+1. Cadangkan app.js dan public-v3-8des.css yang aktif.
+2. Ganti kedua file tersebut dengan file dari patch ini.
+3. Commit changes di GitHub.
+4. Setelah GitHub Pages update, tekan Ctrl+Shift+R.

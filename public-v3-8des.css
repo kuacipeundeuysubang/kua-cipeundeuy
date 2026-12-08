@@ -165,3 +165,22 @@ body{background:#f6f9f6}
 @media(max-width:900px){.v3-service-info-items{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-service-info-item:first-child{grid-column:1/-1}}
 @media(max-width:620px){.v3-quick{grid-template-columns:repeat(3,minmax(0,1fr))}.v3-quick a{min-height:98px}.v3-service-info{padding:15px}.v3-service-info-items{grid-template-columns:1fr}.v3-service-info-item:first-child{grid-column:auto}.v3-announcement-intro:before{display:none}}
 @media(prefers-reduced-motion:reduce){.v3-quick a,.v3-announcement-list .announcement-row,.v3-month-bar,.v3-service-info-item{transition:none!important}.v3-quick a:hover,.v3-announcement-list .announcement-row:hover{transform:none}}
+
+/* Revisi satu warna untuk area pengumuman nikah */
+.v3-announcement-board{background:linear-gradient(135deg,#0b5a46 0%,#0f7f62 100%);border:1px solid rgba(10,83,63,.22);box-shadow:0 18px 38px rgba(10,57,40,.14)}
+.v3-announcement-intro{background:transparent;padding-right:24px}
+.v3-announcement-intro:before{content:'';position:absolute;left:22px;bottom:18px;width:120px;height:1px;background:linear-gradient(90deg,rgba(234,213,142,.95),rgba(234,213,142,0));pointer-events:none}
+.v3-announcement-list{background:transparent;color:#fff;position:relative}
+.v3-announcement-list:before{content:'';position:absolute;inset:14px 16px 14px 0;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);pointer-events:none}
+.v3-announcement-list>*{position:relative;z-index:1}
+.v3-announcement-list .v3-spotlight-head strong{color:#f9fbf9;font-size:18px}
+.v3-spotlight-dot{background:rgba(255,255,255,.12);color:#eff7f2;border:1px solid rgba(255,255,255,.14)}
+.v3-announcement-list .announcement-row{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 20px rgba(5,39,28,.10)}
+.v3-announcement-list .announcement-row h3{color:#fff}
+.v3-announcement-list .announcement-row p{color:#dceee6}
+.v3-announcement-list .date-tile{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.12)}
+.v3-announcement-list .date-tile small{color:#e6f4ee}
+.v3-announcement-list .announcement-row button{color:#fff;background:rgba(255,255,255,.10);border-radius:10px}
+.v3-announcement-list .announcement-row button:hover{background:rgba(255,255,255,.18)}
+.v3-announcement-list .loading,.v3-announcement-list .empty{background:rgba(255,255,255,.09);color:#eef8f2;border:1px solid rgba(255,255,255,.10)}
+@media (max-width:920px){.v3-announcement-list:before{inset:0;border-radius:0;border-top:1px solid rgba(255,255,255,.12)}}
