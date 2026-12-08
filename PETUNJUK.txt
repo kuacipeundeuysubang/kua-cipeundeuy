@@ -1,11 +1,11 @@
-PATCH WARNA + IKON KONTAK KUA CIPEUNDEUY
+Patch ini berisi:
+- judul kiri pengumuman diganti menjadi sambutan “Selamat Datang di Layanan Digital KUA Cipeundeuy”
+- tulisan pembuka kecil dihapus
+- area pengumuman diberi aksen garis/shadow putih transparan seperti footer
+- beberapa area putih di beranda diberi sentuhan dekoratif ringan agar lebih menyatu
 
-Ditujukan untuk website yang sudah memakai desain V3 satu warna dan judul bulan berjalan.
-Isi patch: index.html, public-v3-8des.css.
-Tidak mengganti app.js, panel admin, atau konfigurasi Supabase.
-
-Langkah pemasangan:
-1. Cadangkan index.html dan public-v3-8des.css yang sedang aktif.
-2. Unggah dua file patch di root repository GitHub.
-3. Commit. Setelah GitHub Pages selesai, buka situs dan refresh Ctrl+Shift+R.
-4. Uji tombol Hubungi Kami, daftar pengumuman, dan tampilan HP.
+Cara pasang:
+1. Cadangkan app.js dan public-v3-8des.css yang aktif.
+2. Ganti kedua file tersebut dengan file dari patch ini.
+3. Commit changes di GitHub.
+4. Setelah GitHub Pages update, tekan Ctrl+Shift+R.

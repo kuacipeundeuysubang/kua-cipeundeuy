@@ -203,3 +203,35 @@ body{background:#f6f9f6}
 /* Keadaan pengumuman tidak tersedia tetap terbaca */
 .v3-announcement-list .loading,.v3-announcement-list .empty{color:#184634;background:#f6fbf7;border:1px solid #d9e9dc}
 @media(prefers-reduced-motion:reduce){.header .contact-top{transition:none}.header .contact-top:hover{transform:none}}
+
+
+/* Revisi estetika beranda Des 8: welcome message + garis halus premium */
+.v3-announcement-board{background:linear-gradient(135deg,#0c5845 0%,#0f7459 100%);border:1px solid rgba(10,83,63,.24);box-shadow:0 20px 44px rgba(10,57,40,.14);position:relative;isolation:isolate;overflow:hidden}
+.v3-announcement-board:before{content:'';position:absolute;inset:auto auto -38px -26px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(255,255,255,.10);box-shadow:0 0 0 22px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.02);pointer-events:none;z-index:0}
+.v3-announcement-board:after{content:'';position:absolute;right:-30px;top:-34px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),rgba(255,255,255,0) 66%);pointer-events:none;z-index:0}
+.v3-announcement-intro,.v3-announcement-list{position:relative;z-index:1}
+.v3-announcement-intro{background:transparent;padding-right:24px}
+.v3-announcement-intro:before{content:'';position:absolute;left:34px;top:34px;width:112px;height:112px;border-radius:24px;border:1px solid rgba(255,255,255,.09);pointer-events:none;transform:rotate(13deg)}
+.v3-announcement-intro:after{content:'';position:absolute;left:34px;bottom:22px;width:132px;height:1px;background:linear-gradient(90deg,rgba(234,213,142,.92),rgba(234,213,142,0));pointer-events:none}
+.v3-announcement-intro h1{max-width:420px;color:#fff;margin-top:0}
+.v3-announcement-intro p{max-width:420px;color:#dceee6}
+.v3-announcement-list{background:transparent;color:#fff;padding:24px}
+.v3-announcement-list:before{content:'';position:absolute;inset:16px 16px 16px 0;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.11);box-shadow:inset 0 1px 0 rgba(255,255,255,.10);pointer-events:none}
+.v3-announcement-list>*{position:relative;z-index:1}
+.v3-announcement-list .v3-spotlight-head strong{color:#f8fbf8;font-size:18px}
+.v3-spotlight-dot{background:rgba(255,255,255,.13);color:#eef8f2;border:1px solid rgba(255,255,255,.16)}
+.v3-announcement-list .announcement-row{background:linear-gradient(180deg,#fbfdfb 0%,#f4f8f6 100%);border:1px solid rgba(255,255,255,.72);box-shadow:0 10px 22px rgba(5,39,28,.08);color:#17382d}
+.v3-announcement-list .announcement-row h3{color:#164535}
+.v3-announcement-list .announcement-row p{color:#547062}
+.v3-announcement-list .date-tile{background:linear-gradient(180deg,#eef7f1,#e4f0e9);color:#124333;border:1px solid rgba(18,67,51,.10)}
+.v3-announcement-list .date-tile small{color:#4f6f62}
+.v3-announcement-list .announcement-row button{color:#1b4f3d;background:#eef6f1;border:1px solid rgba(21,86,62,.10);border-radius:10px}
+.v3-announcement-list .announcement-row button:hover{background:#e5f1eb}
+.v3-announcement-list .loading,.v3-announcement-list .empty{background:rgba(255,255,255,.11);color:#eef8f2;border:1px solid rgba(255,255,255,.12)}
+
+/* Sentuhan garis/shadow ringan di area putih agar lebih menyatu */
+.v3-quick a,.v3-stats-layout>section,.v3-service-info{position:relative;overflow:hidden}
+.v3-quick a:before,.v3-stats-layout>section:before,.v3-service-info:before{content:'';position:absolute;right:-32px;top:-24px;width:128px;height:128px;border-radius:28px;border:1px solid rgba(255,255,255,.55);opacity:.34;transform:rotate(28deg);pointer-events:none}
+.v3-quick a:after,.v3-stats-layout>section:after,.v3-service-info:after{content:'';position:absolute;left:-28px;bottom:-44px;width:138px;height:138px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.42),rgba(255,255,255,0) 66%);opacity:.34;pointer-events:none}
+.v3-quick a>*,.v3-stats-layout>section>*,.v3-service-info>*{position:relative;z-index:1}
+@media(max-width:760px){.v3-announcement-list:before{inset:0;border-radius:0;border-top:1px solid rgba(255,255,255,.12)}.v3-announcement-intro:before{display:none}}
