@@ -244,3 +244,15 @@ body{background:#f6f9f6}
 .v3-public-home .v3-announcement-intro>h1,
 .v3-public-home .v3-announcement-intro>p,
 .v3-public-home .v3-announcement-intro>.v3-primary-link{position:relative;z-index:2}
+
+/* Patch motif: pola diagonal putih seperti footer, sangat halus pada hijau pengumuman.
+   Overlay hanya pada lapisan belakang, tidak menimpa tulisan atau kartu putih. */
+.v3-public-home .v3-announcement-board::after{
+  content:"";display:block;position:absolute;inset:0;width:auto;height:auto;
+  border-radius:inherit;pointer-events:none;z-index:0;
+  background:
+    repeating-linear-gradient(45deg,transparent 0 24px,rgba(255,255,255,.042) 24px 25px,transparent 25px 49px),
+    repeating-linear-gradient(-45deg,transparent 0 24px,rgba(255,255,255,.032) 24px 25px,transparent 25px 49px);
+}
+.v3-public-home .v3-announcement-intro,
+.v3-public-home .v3-announcement-list{position:relative;z-index:1}
