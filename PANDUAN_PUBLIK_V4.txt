@@ -1,0 +1,20 @@
+KUA Cipeundeuy – Paket publik V4 (gabungan desain dan fitur asli)
+
+Sumber: KUA CIPEUNDEUY WEB 2026.zip (file asli terbaru yang tersedia).
+Perubahan pada website publik: index.html, app.js, penambahan public-v4.css.
+Panel admin, login, catin, arsip, impor/ekspor dan Supabase existing TIDAK diubah.
+
+UNTUK GITHUB:
+1. Cadangkan repository aktif (download ZIP/commit).
+2. Gunakan paket PATCH hanya jika file aktif sama dengan sumber di atas.
+3. Upload index.html, app.js dan public-v4.css ke root repository.
+4. Commit, periksa GitHub Pages Actions, refresh browser.
+5. Uji beranda, tiap menu, pengumuman, tombol share/unduh, statistik tahunan, admin, catin.
+
+UNTUK SUPABASE:
+Tidak perlu mengubah koneksi atau tabel untuk desain publik.
+Statistik tahunan memakai RPC yang sudah ada. Grafik bulanan baru memerlukan RPC agregat (file SQL opsional).
+Telaah SQL tersebut bersama admin database sebelum dijalankan di production.
+Jika belum dijalankan, beranda akan menampilkan pesan bahwa rekap bulanan belum tersedia, BUKAN angka simulasi.
+
+PENTING: Paket belum diuji dengan login maupun transaksi Supabase langsung. Jangan unggah seluruh isi folder bila repository aktif berbeda versi, karena file admin dapat tertimpa.
