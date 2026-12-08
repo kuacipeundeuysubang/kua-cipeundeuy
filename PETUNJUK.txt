@@ -1,10 +1,7 @@
-Patch ini memperbarui area pengumuman pada beranda:
-- blok pengumuman dibuat satu nuansa warna hijau
-- judul sisi kanan menjadi "Pengumuman Kehendak Nikah · <bulan> <tahun>"
-- file yang diganti hanya app.js dan public-v3-8des.css
+PERBAIKAN JUDUL PENGUMUMAN
+Judul menjadi Pengumuman Kehendak Nikah · Bulan Tahun saat ini (waktu Indonesia Barat).
+Bulan/tahun tidak bergantung pada tanggal akad atau data pengumuman.
 
-Cara pasang:
-1. Cadangkan app.js dan public-v3-8des.css yang aktif.
-2. Ganti kedua file tersebut dengan file dari patch ini.
-3. Commit changes di GitHub.
-4. Setelah GitHub Pages update, tekan Ctrl+Shift+R.
+Ganti hanya app.js pada root repository GitHub dengan file ini.
+Simpan cadangan app.js lama sebelum mengganti, lalu Commit changes dan refresh Ctrl+Shift+R.
+CSS dan file lain tidak perlu diganti.
