@@ -1,7 +1,11 @@
-PERBAIKAN JUDUL PENGUMUMAN
-Judul menjadi Pengumuman Kehendak Nikah · Bulan Tahun saat ini (waktu Indonesia Barat).
-Bulan/tahun tidak bergantung pada tanggal akad atau data pengumuman.
+PATCH WARNA + IKON KONTAK KUA CIPEUNDEUY
 
-Ganti hanya app.js pada root repository GitHub dengan file ini.
-Simpan cadangan app.js lama sebelum mengganti, lalu Commit changes dan refresh Ctrl+Shift+R.
-CSS dan file lain tidak perlu diganti.
+Ditujukan untuk website yang sudah memakai desain V3 satu warna dan judul bulan berjalan.
+Isi patch: index.html, public-v3-8des.css.
+Tidak mengganti app.js, panel admin, atau konfigurasi Supabase.
+
+Langkah pemasangan:
+1. Cadangkan index.html dan public-v3-8des.css yang sedang aktif.
+2. Unggah dua file patch di root repository GitHub.
+3. Commit. Setelah GitHub Pages selesai, buka situs dan refresh Ctrl+Shift+R.
+4. Uji tombol Hubungi Kami, daftar pengumuman, dan tampilan HP.

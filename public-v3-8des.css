@@ -184,3 +184,22 @@ body{background:#f6f9f6}
 .v3-announcement-list .announcement-row button:hover{background:rgba(255,255,255,.18)}
 .v3-announcement-list .loading,.v3-announcement-list .empty{background:rgba(255,255,255,.09);color:#eef8f2;border:1px solid rgba(255,255,255,.10)}
 @media (max-width:920px){.v3-announcement-list:before{inset:0;border-radius:0;border-top:1px solid rgba(255,255,255,.12)}}
+
+/* V3: Kontras daftar pengumuman dan tombol Hubungi Kami */
+.header .contact-top{background:linear-gradient(135deg,#d6b56c,#efdaa2);border:1px solid #b89145;color:#193e31;font-weight:750;font-size:12px;letter-spacing:.1px;gap:8px;border-radius:12px;padding:11px 16px;box-shadow:0 7px 18px rgba(116,88,35,.18),inset 0 1px 0 rgba(255,255,255,.55);transition:background .18s,transform .18s,box-shadow .18s}
+.header .contact-top:hover{background:linear-gradient(135deg,#e5ca86,#f5e4b7);transform:translateY(-1px);box-shadow:0 10px 22px rgba(116,88,35,.24)}
+.header .contact-top:focus-visible{outline:3px solid #17634a;outline-offset:3px}
+.header .contact-top svg{width:17px;height:17px}
+.header .contact-top i:last-child svg{width:14px;height:14px}
+/* Putih hangat pada kartu, kontras dengan panel hijau utama */
+.v3-announcement-list .announcement-row{background:linear-gradient(135deg,#ffffff,#f6fbf7);border:1px solid #d6e9dc;color:#173e31;box-shadow:0 6px 18px rgba(4,47,31,.16)}
+.v3-announcement-list .announcement-row:hover{background:#fff;border-color:#c0dccb;box-shadow:0 10px 24px rgba(4,47,31,.19)}
+.v3-announcement-list .announcement-row h3{color:#183f31}
+.v3-announcement-list .announcement-row p{color:#63746b}
+.v3-announcement-list .date-tile{background:#e4f1e8;color:#194d38;border:1px solid #d5e7db}
+.v3-announcement-list .date-tile small{color:#44745b}
+.v3-announcement-list .announcement-row button{color:#18583e;background:#e8f4ec;border:1px solid #d2e6d9}
+.v3-announcement-list .announcement-row button:hover{color:#fff;background:#176c4c}
+/* Keadaan pengumuman tidak tersedia tetap terbaca */
+.v3-announcement-list .loading,.v3-announcement-list .empty{color:#184634;background:#f6fbf7;border:1px solid #d9e9dc}
+@media(prefers-reduced-motion:reduce){.header .contact-top{transition:none}.header .contact-top:hover{transform:none}}
