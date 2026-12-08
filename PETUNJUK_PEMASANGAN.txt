@@ -1,19 +1,20 @@
-KUA Cipeundeuy - Revisi admin calon pengantin & Bimwin V5 (gabungan V4 + perbaikan cetak)
+PATCH TAMPILAN V3 – DASAR WEBSITE AKTIF 8 DESEMBER 2026
 
-BELUM PERLU UPLOAD jika masih ingin mengumpulkan perbaikan.
+PERUBAHAN TERBATAS:
+- index.html: menambah satu referensi CSS public-v3-8des.css.
+- app.js: hanya mengganti fungsi home() (beranda publik).
+- public-v3-8des.css: stylesheet tambahan khusus desain V3.
 
-Perubahan V5:
-- Cetak daftar hadir: hanya Tanggal dan Lokasi di informasi atas.
-- Lokasi cetak dibakukan: Balai KUA Kec. Cipeundeuy.
-- Tidak menampilkan kelompok, jumlah peserta, atau lokasi/kelompok di bawah nama calon suami.
-- Form pemeriksaan admin: lokasi Bimwin dipilih melalui dropdown satu pilihan baku.
-- Dua kolom tanda tangan calon suami/istri tetap ada.
-- Filter Arsip Formulir / Jadwal Bimwin, penomoran, dan logika cetak V4 tetap ada.
-- Lokasi tersimpan lama tidak otomatis diubah di database. Saat petugas menyimpan kembali formulir, nilai baru akan mengikuti pilihan baku.
+TIDAK DIUBAH: file admin, autentikasi, konfigurasi database, tabel Supabase, poster, serta fungsi data asli.
 
-FILE WEBSITE YANG BERUBAH: catin-admin.js, catin-documents.js.
-catin.css disertakan dari V4 agar paket tetap lengkap; tidak ada perubahan CSS V5.
-01_SQL_NOMOR_TETAP.sql hanya arsip referensi. Jangan jalankan ulang bila SQL sudah diterapkan dengan benar.
+PEMASANGAN DI GITHUB:
+1. Backup repository aktif (Code > Download ZIP).
+2. Unggah ketiga file tersebut pada root repository (bukan folder tambahan).
+3. Commit perubahan, lalu hard-refresh Ctrl+Shift+R setelah deployment.
+4. Uji Beranda, Layanan, Profil, Pegawai, Informasi, Pengumuman dan panel admin.
+5. Bila ada masalah: kembalikan index.html dan app.js lama, hapus public-v3-8des.css.
 
-Jika siap memasang: cadangkan file saat ini, unggah hanya catin-admin.js, catin-documents.js, catin.css ke folder yang sama di GitHub, lalu commit. Tidak perlu menimpa file lain.
-Verifikasi: sintaks JS dan konten paket diperiksa, tetapi pengujian di browser/produksi belum dilakukan.
+STATISTIK BULANAN:
+Belum terhubung ke fungsi agregat yang terbukti ada pada website 8 Desember. Area bulanan tidak mengklaim data simulasi. Grafik tahunan tetap mengambil data RPC publik yang telah digunakan website lama.
+
+Tidak perlu menjalankan SQL Supabase untuk patch visual ini.
